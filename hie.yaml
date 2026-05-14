@@ -1,0 +1,7 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "tarea-kiki:lib"
+
+    - path: "./test"
+      component: "tarea-kiki:test:tarea-kiki-test"
